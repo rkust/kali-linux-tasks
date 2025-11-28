@@ -1,2 +1,54 @@
 # kali-linux-tasks
-Kali Linux tasks: SSH key authentication, iptables rules, logwatch automation and system configuration files.
+Набор учебных заданий по администрированию и базовой кибербезопасности в Kali Linux.  
+
+---
+
+Task 1 — Системный аудит
+Скрипт `get_all_info.sh` собирает информацию о системе:
+- установленные пакеты  
+- процессы  
+- открытые порты  
+- версия ядра и ОС  
+- автоустановка `cowsay` и `sl`  
+- создание архива **OS_RESULTS.tar**  
+
+Файлы задания:  
+`get_all_info.sh`, `info`, `OS_RESULTS.tar`
+
+---
+
+Task 2 — Пользователи и права
+Скрипт `setup_users.sh`:
+- создаёт пользователей и группы  
+- ограничивает доступ к домашним директориям  
+- настраивает привилегии групп  
+- устанавливает `apache2` и проверяет работу службы  
+- разрешает sudo без пароля для default_users  
+
+Файл задания:  
+`setup_users.sh`
+
+---
+
+Task 3 — logwatch + postfix + cron
+Настройка автоматической отправки отчётов logwatch на почту каждый день в 00:00.
+
+Файлы задания:  
+- `cron.txt` — конфигурация cron  
+- `main.cf` — конфигурация postfix  
+
+---
+
+Task 4 — SSH + firewall
+- настройка SSH-доступа по ключам  
+- запрет входящих подключений к порту 80/tcp  
+- экспорт настроек SSH и правил iptables  
+
+Файлы задания:  
+- `sshd_config`  
+- `authorized_keys`  
+- `iptables.txt`
+
+---
+
+Проект выполнен в учебных целях
