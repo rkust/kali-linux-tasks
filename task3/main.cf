@@ -1,0 +1,16 @@
+# === MAIL.RU SMTP SETTINGS ===
+
+relayhost = [smtp.mail.ru]:587
+
+smtp_use_tls = yes
+smtp_tls_security_level = encrypt
+smtp_tls_loglevel = 1
+
+smtp_sasl_auth_enable = yes
+smtp_sasl_password_maps = hash:/etc/postfix/sasl_passwd
+smtp_sasl_tls_security_options = noanonymous
+smtp_sasl_mechanism_filter = login
+
+inet_protocols = ipv4
+
+smtp_generic_maps = hash:/etc/postfix/generic
